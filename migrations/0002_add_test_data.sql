@@ -1,0 +1,22 @@
+INSERT INTO subscriptions (id, user_id, service_name, price, start_date) VALUES
+('11111111-1111-1111-1111-111111111111', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', 'Netflix', 1200, '2024-01-01'),
+('22222222-2222-2222-2222-222222222222', 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb', 'YouTube', 700, '2024-01-10'),
+('33333333-3333-3333-3333-333333333333', 'cccccccc-cccc-cccc-cccc-cccccccccccc', 'YouTube', 900, '2024-02-01'),
+('44444444-4444-4444-4444-444444444444', 'dddddddd-dddd-dddd-dddd-dddddddddddd', 'Netflix', 650, '2024-02-05'),
+('55555555-5555-5555-5555-555555555555', 'eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee', 'Netflix', 1100, '2024-02-10'),
+('66666666-6666-6666-6666-666666666666', 'ffffffff-ffff-ffff-ffff-ffffffffffff', 'Netflix', 1000, '2024-03-01'),
+('77777777-7777-7777-7777-777777777777', '11111111-aaaa-bbbb-cccc-111111111111', 'YouTube', 950, '2024-03-10'),
+('88888888-8888-8888-8888-888888888888', '22222222-aaaa-bbbb-cccc-222222222222', 'Netflix', 1200, '2024-03-15'),
+('99999999-9999-9999-9999-999999999999', '33333333-aaaa-bbbb-cccc-333333333333', 'YouTube', 700, '2024-04-01'),
+('aaaaaaaa-1111-2222-3333-aaaaaaaaaaaa', '44444444-aaaa-bbbb-cccc-444444444444', 'YouTube', 900, '2024-04-05'),
+('bbbbbbbb-1111-2222-3333-bbbbbbbbbbbb', '55555555-aaaa-bbbb-cccc-555555555555', 'Netflix', 650, '2024-04-10'),
+('cccccccc-1111-2222-3333-cccccccccccc', '66666666-aaaa-bbbb-cccc-666666666666', 'Netflix', 1100, '2024-05-01'),
+('dddddddd-1111-2222-3333-dddddddddddd', '77777777-aaaa-bbbb-cccc-777777777777', 'YouTube', 1000, '2024-05-03'),
+('eeeeeeee-1111-2222-3333-eeeeeeeeeeee', '88888888-aaaa-bbbb-cccc-888888888888', 'Netflix', 950, '2024-05-05'),
+('ffffffff-1111-2222-3333-ffffffffffff', '99999999-aaaa-bbbb-cccc-999999999999', 'Netflix', 1200, '2024-06-01'),
+('12121212-1212-1212-1212-121212121212', 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb', 'Netflix', 700, '2024-06-03'),
+('13131313-1313-1313-1313-131313131313', 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb', 'YouTube', 900, '2024-06-10'),
+('14141414-1414-1414-1414-141414141414', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', 'YouTube', 650, '2024-07-01'),
+('15151515-1515-1515-1515-151515151515', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', 'YouTube', 1100, '2024-07-05'),
+('16161616-1616-1616-1616-161616161616', 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', 'Netflix', 1000, '2024-07-10');
+

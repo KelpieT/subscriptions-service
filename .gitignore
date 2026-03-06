@@ -1,0 +1,23 @@
+# Binaries
+/app
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+bin/
+dist/
+
+# Go
+vendor/
+*.test
+coverage.out
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
